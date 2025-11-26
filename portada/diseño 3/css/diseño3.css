@@ -1,0 +1,152 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background: #eef0f3;
+}
+
+.header {
+    width: 100%;
+    background: white;
+    padding: 25px 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-radius: 0 0 20px 20px;
+}
+
+.logo {
+    width: 55px;
+}
+
+.nav a {
+    margin: 0 15px;
+    text-decoration: none;
+    color: #333;
+    font-weight: 500;
+}
+
+.login-btn {
+    background: #ff875a;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 25px;
+    color: white;
+    cursor: pointer;
+}
+
+.hero {
+    display: flex;
+    padding: 50px;
+    align-items: center;
+}
+
+.hero-left {
+    width: 45%;
+}
+
+.hero-left h1 {
+    font-size: 38px;
+    color: #2c2c2c;
+}
+
+.hero-left p {
+    margin: 20px 0;
+    color: #555;
+    font-size: 15px;
+}
+
+.btn-orange {
+    background: #ff875a;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 25px;
+    border: none;
+    cursor: pointer;
+}
+
+.hero-img {
+    width: 520px;
+    border-radius: 15px;
+}
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+    padding: 50px;
+}
+
+.gallery-img {
+    width: 100%;
+    border-radius: 15px;
+}
+.featured {
+    display: flex;
+    align-items: center;
+    padding: 50px;
+}
+
+.featured-left {
+    width: 40%;
+}
+
+.featured-left h2 {
+    font-size: 32px;
+}
+
+.featured-left p {
+    color: #555;
+    margin-top: 10px;
+}
+
+.featured-img {
+    width: 500px;
+    border-radius: 15px;
+}
+
+.products {
+    padding: 50px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.product-card {
+    background: #2f3338;
+    padding: 20px;
+    border-radius: 20px;
+    text-align: center;
+}
+
+.product-card img {
+    width: 80%;
+    border-radius: 10px;
+}
+
+.product-card p {
+    color: white;
+    margin: 15px 0;
+}
+
+.btn-dark {
+    background: #ff875a;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 20px;
+    color: white;
+}
+.bottom {
+    padding: 50px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.bottom-img {
+    width: 380px;
+    border-radius: 10px;
+}

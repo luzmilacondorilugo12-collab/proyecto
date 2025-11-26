@@ -1,0 +1,146 @@
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(145deg, #efecfb, #ece9fe);
+    display: flex;
+}
+
+.sidebar {
+    width: 70px;
+    background: #ffffff40;
+    backdrop-filter: blur(25px);
+    height: 100vh;
+    padding: 20px 0;
+    text-align: center;
+}
+
+.sidebar ul {
+    margin-top: 60px;
+    padding: 0;
+    list-style: none;
+}
+
+.sidebar li {
+    margin: 25px 0;
+    font-size: 22px;
+    cursor: pointer;
+}
+
+.container {
+    width: 100%;
+    padding: 20px 40px;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h2 {
+    margin: 0;
+}
+
+.search-box input {
+    width: 260px;
+    padding: 10px;
+    border-radius: 25px;
+    border: none;
+    background: #ffffff;
+}
+
+.icons {
+    display: flex;
+    gap: 15px;
+    align-items: center;
+}
+
+.icon {
+    width: 25px;
+}
+
+.profile {
+    width: 35px;
+    border-radius: 50%;
+}
+
+
+.cards-row {
+    margin-top: 40px;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.card {
+    background: #ffffffd9;
+    padding: 20px;
+    border-radius: 20px;
+    box-shadow: 0 8px 25px #00000010;
+}
+
+.card .number {
+    font-size: 25px;
+    margin: 5px 0;
+}
+
+.card span {
+    color: #8d8d8d;
+}
+
+.small {
+    font-size: 13px;
+    color: #6c6c6c;
+}
+
+
+.invoices {
+    margin-top: 40px;
+    display: grid;
+    grid-template-columns: 1.4fr 1fr 1fr 1.4fr;
+    gap: 20px;
+}
+
+.big-card {
+    background: #763bff;
+    color: white;
+    padding: 30px;
+    border-radius: 25px;
+    text-align: center;
+}
+
+.big-card h3 {
+    font-size: 45px;
+}
+
+.big-card h2 {
+    margin-top: 10px;
+}
+
+.mini-card {
+    background: #ffffff;
+    padding: 25px;
+    border-radius: 20px;
+    box-shadow: 0 8px 20px #00000015;
+}
+
+.graph-card {
+    background: #ffffffc5;
+    padding: 25px;
+    border-radius: 20px;
+    box-shadow: 0 8px 20px #00000015;
+}
+
+.bars {
+    display: flex;
+    align-items: flex-end;
+    height: 180px;
+    gap: 12px;
+    margin-top: 15px;
+}
+
+.bars div {
+    width: 20px;
+    background: linear-gradient(#8d55ff, #5c29ff);
+    border-radius: 10px;
+}
